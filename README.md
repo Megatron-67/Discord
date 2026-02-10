@@ -1,1 +1,1 @@
-# Discord
+# Join Dicord
