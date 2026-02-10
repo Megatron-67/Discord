@@ -1,1 +1,1 @@
-# Join Dicord
+https://discorddc.vercel.app/
